@@ -20,7 +20,7 @@
 
 
 # ₛₖᵢₗₗₛ
-- <code><img height="40" src="[https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/768px-React-icon.svg.png](https://vectorified.com/images/react-js-icon-17.png)"></code> ReactJs (NextJs)
+- <code><img height="40" width = "75%" src="[https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/768px-React-icon.svg.png](https://vectorified.com/images/react-js-icon-17.png)"></code> ReactJs (NextJs)
 <!---  <code><img height="40" src="https://github.com/nvrr/nvrr/blob/main/asset/java.sng"></code> Learning JAVA  -->
 - <code><img height="40" src="https://github.com/nvrr/nvrr/blob/main/asset/bootstrap4.png"></code> Bootsrtap, TailwindCSS
  - <code><img height="40" src="https://github.com/nvrr/nvrr/blob/main/asset/python.png"></code> Python Fastapi along with LLM Langchain, RAG Pipelines, Vector Databases(pgvectors) -prostgresql, MySql)
