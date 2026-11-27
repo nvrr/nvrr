@@ -21,17 +21,18 @@
 
 # ₛₖᵢₗₗₛ
 - <code><img height="40" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/768px-React-icon.svg.png"></code> ReactJs (NextJs)
-<!---  <code><img height="40" src="https://github.com/nvrr/nvrr/blob/main/asset/java.sng"></code> Learning JAVA 
+<!---  <code><img height="40" src="https://github.com/nvrr/nvrr/blob/main/asset/java.sng"></code> Learning JAVA  -->
 - <code><img height="40" src="https://github.com/nvrr/nvrr/blob/main/asset/bootstrap4.png"></code> Bootsrtap, TailwindCSS
-<!-- - <code><img height="40" src="https://github.com/nvrr/nvrr/blob/main/asset/python.png"></code> Python, DBMS by using Sqlite and Data Science
+ - <code><img height="40" src="https://github.com/nvrr/nvrr/blob/main/asset/python.png"></code> Python Fastapi along with LLM Langchain, RAG Pipelines, Vector Databases(pgvectors) -prostgresql, MySql)
 
- -->
- <!-- 
+
+
 # <img  height = "30" width = "30" src= "https://github.com/nvrr/nvrr/blob/main/asset/images/photo_2021-02-06_11-39-46.jpg"/> Gₑₜ ᵢₙ ₜₒᵤcₕ
 - Linkedin: [https://www.linkedin.com/in/nvr-39](https://www.linkedin.com/in/nvr-39)
+ <!-- 
 - Dribbble: [https://dribbble.com/NVR](https://dribbble.com/NVR)
 - Twitter: [@nvr_coder](https://twitter.com/nvr_coder)
-- Dev.to: [https://dev.to/nvr](https://dev.to/nvr)
+- Dev.to: [https://dev.to/nvr](https://dev.to/nvr)    -->
 - Gmail: [thevenkatraju@gmail.com](thevenkatraju@gmail.com)
 
 # ₚᵣₒfᵢₗₑ ₛₜₐₜₛ.
