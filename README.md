@@ -23,7 +23,7 @@
 - <code><img height="40" src="https://tse4.mm.bing.net/th/id/OIP.cVXIDUHD7-p6V1DB6qct9gHaCc?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"></code> ReactJs (NextJs)
 <!---  <code><img height="40" src="https://github.com/nvrr/nvrr/blob/main/asset/java.sng"></code> Learning JAVA  -->
 - <code><img height="40" src="https://github.com/nvrr/nvrr/blob/main/asset/bootstrap4.png"></code> Bootsrtap, TailwindCSS
- - <code><img height="40" src="https://github.com/nvrr/nvrr/blob/main/asset/python.png">  <img height="60" src="https://www.aiinsync.com/static/images/Rag_power.jpeg">  </code> Python Fastapi along with LLM Langchain, RAG Pipelines, Vector Databases(pgvectors) -prostgresql, MySql)
+ - <code><img height="40" src="https://github.com/nvrr/nvrr/blob/main/asset/python.png">  <img height="60" src="[https://www.aiinsync.com/static/images/Rag_power.jpeg](https://as2.ftcdn.net/jpg/16/02/84/59/1000_F_1602845905_ibRJ2NHXvmSxj2HZzWqOy952pgxVvTQ7.jpg)">  </code> Python Fastapi along with LLM Langchain, RAG Pipelines, Vector Databases(pgvectors) -prostgresql, MySql)
 
 
 
