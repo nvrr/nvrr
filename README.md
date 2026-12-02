@@ -29,7 +29,7 @@
 
 
 # <img  height = "30" width = "30" src= "https://github.com/nvrr/nvrr/blob/main/asset/images/photo_2021-02-06_11-39-46.jpg"/> Gₑₜ ᵢₙ ₜₒᵤcₕ
-- Linkedin: [https://www.linkedin.com/in/nvr-39](https://www.linkedin.com/in/nvr-39)
+- Linkedin: [https://www.linkedin.com/in/nvr39](https://www.linkedin.com/in/nvr39/)
  <!-- 
 - Dribbble: [https://dribbble.com/NVR](https://dribbble.com/NVR)
 - Twitter: [@nvr_coder](https://twitter.com/nvr_coder)
