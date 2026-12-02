@@ -24,7 +24,7 @@
 <!---  <code><img height="40" src="https://github.com/nvrr/nvrr/blob/main/asset/java.sng"></code> Learning JAVA  -->
 - <code><img height="40" src="https://github.com/nvrr/nvrr/blob/main/asset/bootstrap4.png"></code> Bootsrtap, TailwindCSS
  - <code><img height="40" src="https://github.com/nvrr/nvrr/blob/main/asset/python.png">    </code> Python Fastapi , postgresql
- - <code><img height="60" src="https://www.shutterstock.com/shutterstock/photos/2705771505/display_1500/stock-vector-llm-large-language-model-and-ai-technology-vector-illustration-2705771505.jpg"></code> LLM Langchain, Langraph RAG Pipelines(OCR + hybrid search + hybrid retrival + reranker + prompt rewriter + multiple query genrator + Human In The Loop + ReAct Agent, Reflection Agent, Reflexion Agent + Multi Agents + Super Agent + Structured Outputs + Tool Calling) Vector Databases(pgvectors) -postgresql.)
+ - <code><img height="60" src="https://www.shutterstock.com/shutterstock/photos/2705771505/display_1500/stock-vector-llm-large-language-model-and-ai-technology-vector-illustration-2705771505.jpg"></code> LLM Langchain, Langraph RAG Pipelines(OCR + Hybrid Search + Hybrid Retrival + Reranker + Prompt Rewriter + Multiple Query Genrator + Human In The Loop + ReAct Agent, Reflection Agent, Reflexion Agent + Multi Agents + Super Agent + Structured Outputs + Tool Calling) Vector Databases(pgvectors) -postgresql.)
 
 
 
